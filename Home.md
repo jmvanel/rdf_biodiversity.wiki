@@ -5,6 +5,10 @@ Welcome to the rdf_biodiversity wiki!
 Leverage on Linked Open Data ( alias Semantic Web ) technologies from W3C ( RDF, OWL, SPARQL, LDP ) to develop web and smartphone applications for recording and accessing nature observations.
 For a start, we will focus on botanical observations, and completely open data (Creative Commons licence or similar).
 
+# Rationale
+The Linked Open Data movement, that started some 15 years ago, offers a rich echosystem of interoperable data and data models.
+Through data formats (Turtle, RDF/XML, JSON-LD) and Web API's (SPARQL, LDP) it facilites data sharing more than any other techniques (pure XML & JSON, classic REST API's) . The SPARQL databases are extremely flexible, and perfectly stadardized, compared to SQL and document or graph databases.
+
 # Building bricks
 
 We will leverage on:
